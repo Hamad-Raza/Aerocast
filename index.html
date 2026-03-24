@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aerocast-Ahead of Storms</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="image.png">
+
+
+
+</head>
+
+<body>
+
+    <div class="nav">
+        <div class="logo-icon">
+            <img src="image.png">
+            <span>Aerocast</span>
+        </div>
+    </div>
+
+    <div class="wrapper">
+
+
+
+        <h3>Weather Tracker</h3>
+        <div class="container">
+
+            <div class="weather-input">
+
+                <p>Enter a City Name Here</p>
+                <input type="text" class="city-input" id="text" placeholder="e.g Islamabad, Cairo, Copenhagen">
+
+             
+                    <button id="search-btn">Search 🔍</button>
+                    <button id="toggle-btn">C → F</button>
+                
+            </div>
+
+            <div class="search-history">
+                <h3>Search History</h3>
+                <ul class="his-list"></ul>
+                <button id="clear-btn">Clear History</button>
+            </div>
+
+
+            <div class="weather-data">
+                <div class="current-weather" id="current-weather">
+                    <div class="details">
+                        <h2>( ___ )</h2>
+                        <h4>Temperature: _°C</h4>
+                        <h4>Wind: _M/S</h4>
+                        <h4>Humidity: _%</h4>
+                    </div>
+
+                    <div class="weather-icon">
+                        <!-- <img src="" alt=""> -->
+                        <h4></h4>
+                    </div>
+
+
+                    <div class="weather-forecast">
+                        <h4>5 Day Forecast</h4>
+                        <!-- <button id="fiveday">5 Days Forecast</button> -->
+                        <div class="forecast-cont">
+                            <!-- 
+                            <div class="forecast-card">
+                                <h2>(11-21-25)</h2>
+                                <img src="https://openweathermap.org/img/wn/10d@2x.png" alt="Weather Image">
+                                <h4>Temperature: 19°C</h4>
+                                <h4>Wind: 4.31 M/S</h4>
+                                <h4>Humidity: 79%</h4>
+                            </div>
+
+                            <div class="forecast-card">
+                                <h2>(11-21-25)</h2>
+                                <img src="https://openweathermap.org/img/wn/10d@2x.png" alt="Weather Image">
+                                <h4>Temperature: 19°C</h4>
+                                <h4>Wind: 4.31 M/S</h4>
+                                <h4>Humidity: 79%</h4>
+                            </div>
+
+                            <div class="forecast-card">
+                                <h2>(11-21-25)</h2>
+                                <img src="https://openweathermap.org/img/wn/10d@2x.png" alt="Weather Image">
+                                <h4>Temperature: 19°C</h4>
+                                <h4>Wind: 4.31 M/S</h4>
+                                <h4>Humidity: 79%</h4>
+                            </div>
+
+                            <div class="forecast-card">
+                                <h2>(11-21-25)</h2>
+                                <img src="https://openweathermap.org/img/wn/10d@2x.png" alt="Weather Image">
+                                <h4>Temperature: 19°C</h4>
+                                <h4>Wind: 4.31 M/S</h4>
+                                <h4>Humidity: 79%</h4>
+                            </div>
+
+                            <div class="forecast-card">
+                                <h2>(11-21-25)</h2>
+                                <img src="https://openweathermap.org/img/wn/10d@2x.png" alt="Weather Image">
+                                <h4>Temperature: 19°C</h4>
+                                <h4>Wind: 4.31 M/S</h4>
+                                <h4>Humidity: 79%</h4>
+                            </div> -->
+
+
+
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+
+
+
+
+        </div>
+
+
+
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
